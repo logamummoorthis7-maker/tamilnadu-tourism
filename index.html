@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tamil Nadu Tourism Planner</title>
+
+<style>
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg,#064e3b,#198754,#20c997);
+    color:white;
+    overflow-x:hidden;
+}
+
+/* Floating Emojis */
+.floating{
+    position:fixed;
+    font-size:28px;
+    animation: float 12s linear infinite;
+    opacity:0.8;
+}
+
+@keyframes float{
+    0%{transform:translateY(100vh);}
+    100%{transform:translateY(-10vh);}
+}
+
+header{
+    text-align:center;
+    padding:90px 20px;
+}
+
+header h1{
+    font-size:45px;
+}
+
+header p{
+    font-size:20px;
+}
+
+section{
+    background:white;
+    color:#333;
+    margin:60px auto;
+    max-width:1200px;
+    padding:50px;
+    border-radius:25px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.3);
+}
+
+section h2{
+    text-align:center;
+    color:#0f5132;
+    margin-bottom:30px;
+}
+
+.grid{
+    display:flex;
+    flex-wrap:wrap;
+    gap:30px;
+    justify-content:center;
+}
+
+.card{
+    background:#e8f5e9;
+    padding:25px;
+    border-radius:20px;
+    width:320px;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    background:#d1f2e1;
+}
+
+.price{
+    font-weight:bold;
+    color:#198754;
+}
+
+.offer{
+    background:#d4edda;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    font-size:18px;
+    margin-top:20px;
+}
+
+form{
+    max-width:650px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+input,select,textarea{
+    padding:14px;
+    border-radius:10px;
+    border:1px solid #ccc;
+}
+
+button{
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:#198754;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#145c32;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    font-size:14px;
+}
+</style>
+
+<script>
+function sendToWhatsApp(event){
+event.preventDefault();
+
+var name=document.getElementById("name").value;
+var phone=document.getElementById("phone").value;
+var place=document.getElementById("place").value;
+var people=document.getElementById("people").value;
+var message=document.getElementById("message").value;
+
+var text="🌿 Tamil Nadu Premium Tour Booking 🌿%0A%0A"+
+"Name: "+name+"%0A"+
+"Phone: "+phone+"%0A"+
+"Destination: "+place+"%0A"+
+"Number of People: "+people+"%0A"+
+"Message: "+message+"%0A%0A"+
+"Interested in discounts & offers.";
+
+window.open("https://wa.me/919790692759?text="+text,"_blank");
+}
+</script>
+
+</head>
+<body>
+
+<!-- Floating Hearts Butterflies Angels -->
+<div class="floating" style="left:5%;animation-duration:15s;">💚</div>
+<div class="floating" style="left:20%;animation-duration:18s;">🦋</div>
+<div class="floating" style="left:35%;animation-duration:20s;">😇</div>
+<div class="floating" style="left:50%;animation-duration:17s;">💚</div>
+<div class="floating" style="left:65%;animation-duration:22s;">🦋</div>
+<div class="floating" style="left:80%;animation-duration:19s;">😇</div>
+
+<header>
+<h1>🌿 Welcome to Tamil Nadu Tourism Planner 🌿</h1>
+<p>Safe • Comfortable • Memorable Travel Experience 💚🦋</p>
+</header>
+
+<section>
+<h2>About Our Tourism Services</h2>
+<p>
+We provide professional travel planning across Tamil Nadu with experienced drivers,
+comfortable vehicles, and friendly tour guidance. 
+Our mission is to give you peaceful, safe and unforgettable journeys.
+</p>
+
+<div class="offer">
+🎉 Special Offer: Book through our website & get up to 20% discount on family packages!
+</div>
+</section>
+
+<section>
+<h2>Popular Tour Packages</h2>
+<div class="grid">
+
+<div class="card">
+<h3>Madurai Spiritual Tour</h3>
+<p><strong>Boarding:</strong> 6:00 AM</p>
+<p>Visit Meenakshi Temple, Thirumalai Nayakkar Mahal & local markets.</p>
+<p class="price">Starting from ₹2,999</p>
+</div>
+
+<div class="card">
+<h3>Rameswaram Holy Tour</h3>
+<p><strong>Boarding:</strong> 5:30 AM</p>
+<p>Temple visit, Pamban Bridge, Agni Theertham sea bath.</p>
+<p class="price">Starting from ₹3,499</p>
+</div>
+
+<div class="card">
+<h3>Kanyakumari Sunrise Tour</h3>
+<p><strong>Boarding:</strong> 4:30 AM</p>
+<p>Sunrise view, Vivekananda Rock Memorial & beach visit.</p>
+<p class="price">Starting from ₹3,999</p>
+</div>
+
+<div class="card">
+<h3>Ooty Hill Station Tour</h3>
+<p><strong>Boarding:</strong> 6:00 AM</p>
+<p>Botanical Garden, Ooty Lake, Doddabetta Peak.</p>
+<p class="price">Starting from ₹4,999</p>
+</div>
+
+<div class="card">
+<h3>Kodaikanal Nature Tour</h3>
+<p><strong>Boarding:</strong> 6:30 AM</p>
+<p>Coaker's Walk, Kodai Lake, Pine Forest.</p>
+<p class="price">Starting from ₹4,499</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>Why Choose Us?</h2>
+<ul>
+<li>✔ Safe & Secure Travel</li>
+<li>✔ Experienced Drivers</li>
+<li>✔ Affordable Pricing</li>
+<li>✔ 24/7 Customer Support</li>
+<li>✔ Comfortable Vehicles</li>
+<li>✔ Special Discounts for Families</li>
+</ul>
+</section>
+
+<section>
+<h2>Customer Testimonials</h2>
+<p>"Very comfortable journey and friendly service!" ⭐⭐⭐⭐⭐</p>
+<p>"Best tour planner in Tamil Nadu!" ⭐⭐⭐⭐⭐</p>
+<p>"Affordable and safe travel experience." ⭐⭐⭐⭐</p>
+</section>
+
+<section>
+<h2>Book Your Tour Now 🦋</h2>
+
+<form onsubmit="sendToWhatsApp(event)">
+<input type="text" id="name" placeholder="Full Name" required>
+<input type="tel" id="phone" placeholder="Phone Number" required>
+
+<select id="place" required>
+<option value="">Select Destination</option>
+<option>Madurai</option>
+<option>Rameswaram</option>
+<option>Kanyakumari</option>
+<option>Ooty</option>
+<option>Kodaikanal</option>
+</select>
+
+<input type="number" id="people" placeholder="Number of People" required>
+
+<textarea id="message" rows="4" placeholder="Special Requests"></textarea>
+
+<button type="submit">Book via WhatsApp 💚</button>
+</form>
+</section>
+
+<footer>
+© 2026 Tamil Nadu Tourism Planner | All Rights Reserved 💚🦋😇
+</footer>
+
+</body>
+</html>
